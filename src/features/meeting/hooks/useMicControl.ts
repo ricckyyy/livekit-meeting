@@ -1,4 +1,4 @@
-    import { useAtom, useAtomValue } from 'jotai';
+import { useAtom, useAtomValue } from 'jotai';
 import { roomAtom, isMutedAtom } from '../stores/meetingAtoms';
 import { useCallback } from 'react';
 
